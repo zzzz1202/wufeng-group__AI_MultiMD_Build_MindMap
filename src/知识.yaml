@@ -51,7 +51,7 @@ $schema: Dialog
       说:
       - 本案例所需要的运行环境主要有 **VSCode** 编辑器和 **Markmap** 扩展插件。
       - 如果还没有安装 VSCode ，你可以选择本订阅平台**「实操案例精选」**专栏的**「Python安装秘籍」**查看详细教程。
-      - 接下来，打开**扩展**(ctrl+shift+x)，在搜索框中输入 **Markmap** ，点击安装即可👇
+      - 接下来，在 VSCode 中打开**扩展**(ctrl+shift+x)，在搜索框中输入 **Markmap** ，点击安装即可👇
 
   - 图片:
       地址: https://res.pandateacher.com/5S8J1RJR1684398135541.png
