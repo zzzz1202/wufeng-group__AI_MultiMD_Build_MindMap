@@ -172,6 +172,7 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:  
+      - 下次你也可以根据这个规律来构建或修改你的思维导图了
       - 不过，有时 GPT 并不会生成【文字】部分的【-】👇
   - 图片:
       地址: https://res.pandateacher.com/QNVMN2C51684487041850.png
