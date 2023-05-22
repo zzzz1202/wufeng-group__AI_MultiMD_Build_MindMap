@@ -104,7 +104,7 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:  
-      - 新建一个 **.md** 文件后，将 GPT 生成的 Markdown 语法粘贴到文件内。
+      - 新建一个 **.md** 文件后，将 GPT 生成的 **Markdown** **语句**粘贴到文件内。
   - 图片:
       地址: https://res.pandateacher.com/8P4U9B7S1684482185230.gif
   - 发言:
