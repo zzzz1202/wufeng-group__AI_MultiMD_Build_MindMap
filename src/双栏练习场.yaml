@@ -24,7 +24,7 @@ $schema: Dialog
       谁: 吴枫
       说:
       - 在 VSCode 打开**扩展**(ctrl+shift+x)，在搜索框中输入 **Markmap** ，点击安装即可👇
-
+  - 旁白: 如果 VSCode 打开后不是中文版，需要退出后重新打开
   - 图片:
       地址: https://res.pandateacher.com/5S8J1RJR1684398135541.png
 
